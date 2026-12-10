@@ -18,7 +18,7 @@ def r5(robot):
     # drop animal
     run_task(robot.both_attachment_turn(left_angle=-700, right_angle=-320, left_speed=3000, right_speed=3000))
     run_task(robot.right_attachment_turn(angle=70, speed=500))
-    wait(800)
+    wait(1000)
     run_task(robot.right_attachment_turn(angle=230, speed=300))
 
     # Go to cane

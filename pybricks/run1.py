@@ -22,15 +22,15 @@ def r1(robot):
     robot.move(distance=21, speed=1000)
 
     #new vine by bear
-    robot.right_attachment_turn(-120, 6000)
+    robot.right_attachment_turn(-105, 6000)
 
     # shake tree
-    robot.turn(15, 800)
-    robot.turn(-15, 800)
+    #robot.turn(15, 800)
+    #robot.turn(-15, 800)
 
     # Go home
     robot.move(distance=-13, speed=1000)
-    robot.right_attachment_turn(-170, 6000)
+    robot.right_attachment_turn(-175, 6000)
     robot.turn(-140, 800)
     robot.move(distance=60, speed=1000)
     robot.stop()
