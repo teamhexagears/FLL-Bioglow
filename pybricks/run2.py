@@ -15,3 +15,4 @@ def r2(robot):
     robot.move(40, speed=1000)
     run_task(robot.both_attachment_turn( left_angle=-85, right_angle=-0, distance=-30))
     run_task(robot.curve_move(radius=-300, distance=-25))
+    robot.stop()

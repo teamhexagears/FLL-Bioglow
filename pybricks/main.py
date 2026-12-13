@@ -5,13 +5,14 @@ from run3 import r3
 from run4 import r4
 from run5 import r5
 from run6 import r6
+from run7 import r7
 from robot import Robot
 from pybricks.tools import multitask, run_task, wait, hub_menu
 from pybricks.parameters import Color
 
 robot = Robot()
 
-original = [1, 2, 3, 4, 5, 6]
+original = [1, 2, 3, 4, 5, 6, 7]
 options = original
 while True:
     # select list
@@ -25,14 +26,14 @@ while True:
         r2(robot)
     elif selected == 3:
         r3(robot)
-    elif selected == 35:
-        r35(robot)
     elif selected == 4:
         r4(robot)
     elif selected == 5:
         r5(robot)
     elif selected == 6:
         r6(robot)
+    elif selected == 7:
+        r7(robot)
 
     robot.hub.light.on(Color.GREEN)
     
