@@ -16,8 +16,8 @@ def r5(robot):
     wait(200)
 
     # drop animal
-    run_task(robot.both_attachment_turn(left_angle=-700, right_angle=-320, left_speed=3000, right_speed=3000))
-    run_task(robot.right_attachment_turn(angle=70, speed=500))
+    run_task(robot.both_attachment_turn(left_angle=-600, right_angle=-320, left_speed=3000, right_speed=3000))
+    run_task(robot.right_attachment_turn(angle=90, speed=500))
     wait(1000)
     run_task(robot.right_attachment_turn(angle=230, speed=300))
 
@@ -35,7 +35,7 @@ def r5(robot):
     # go to ants
     robot.move(-50, speed=1000)
     robot.turn(-35, speed=800)
-    run_task(robot.both_attachment_turn(right_angle=300, right_speed=500, distance=25, move_speed=90))
+    run_task(robot.both_attachment_turn(right_angle=300, right_speed=500, distance=30, move_speed=90))
     
     # Push Ant
     #robot.move(distance=25, speed=90)
