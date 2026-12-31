@@ -28,7 +28,7 @@ def r5(robot):
     robot.move(8.2, speed=100)
 
     # Lift cane
-    run_task(robot.right_attachment_turn(angle=80, speed=500))
+    run_task(robot.right_attachment_turn(angle=160, speed=500))
     robot.turn(25, speed=100)
     robot.turn(-33, speed=100)
     

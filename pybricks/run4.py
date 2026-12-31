@@ -14,17 +14,17 @@ def r4(robot):
 
     # Lift Roof
     robot.right_attachment_turn(angle=-90, speed=1000)
-    robot.right_attachment_turn(angle=200, speed=150)
+    robot.right_attachment_turn(angle=200, speed=250)
     wait(100)
-    robot.right_attachment_turn(angle=-110, speed=250)
+    robot.right_attachment_turn(angle=-110, speed=500)
 
     # Go to Window to the Past (M11)
     robot.move(-21,1000)
-    robot.turn(38,800)
+    robot.turn(37,800)
     robot.move(59,1000)
 
     # Get seed
-    robot.left_attachment_turn(-155)
+    robot.left_attachment_turn(-155, speed=250)
 
     # Go blue base
     robot.turn(30,800)

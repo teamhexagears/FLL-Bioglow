@@ -39,9 +39,11 @@ def r1(robot):
 # Starting position: 3rd square from the left
     # GO TO TREE 
     robot.right_attachment_reset(-200)
-    run_task(robot.curve_move(radius=700, distance=85, speed=500, right_angle=-150, right_speed=60))
-    robot.turn(-70, 800)
-    robot.right_attachment_turn(250, 600)
-    robot.move(distance=5, speed=100)
-    robot.right_attachment_turn(-150, 600)
-    robot.move(7,100)
+    run_task(robot.curve_move(radius=700, distance=78.5, speed=500, right_angle=-150, right_speed=60))
+    robot.turn(-64.5, 800)
+    robot.right_attachment_turn(125, 600)
+    robot.move(15, 100)
+    robot.right_attachment_turn(-120, 600)
+    robot.move(distance=30, speed=100)
+    robot.turn(15, 100)
+    robot.move(-8,100, 100)
