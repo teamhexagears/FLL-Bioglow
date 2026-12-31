@@ -4,9 +4,9 @@ if __name__ == "__main__":
 from pybricks.tools import run_task, wait 
 
 def r8(robot):
-    robot.move(60, 750)
-    robot.move(30,1000)
-    robot.turn(-60)
-    robot.turn(60)
+    robot.move(58, 750)
+    robot.move(32,1000)
+    robot.turn(-85)
+    robot.turn(85)
     robot.move(-90, 1000)
     robot.stop()

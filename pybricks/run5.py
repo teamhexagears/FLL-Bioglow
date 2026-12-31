@@ -22,13 +22,13 @@ def r5(robot):
     run_task(robot.right_attachment_turn(angle=230, speed=300))
 
     # Go to cane
-    robot.move(-6.5, speed=1000)
+    robot.move(-7.5, speed=1000)
     robot.turn(45, speed=800)
     run_task(robot.both_attachment_turn(right_angle=-300, right_speed=300, distance=-5))
-    robot.move(8.2, speed=100)
+    robot.move(7, speed=100)
 
     # Lift cane
-    run_task(robot.right_attachment_turn(angle=160, speed=500))
+    run_task(robot.right_attachment_turn(angle=120, speed=500))
     robot.turn(25, speed=100)
     robot.turn(-33, speed=100)
     
